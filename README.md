@@ -24,7 +24,7 @@
 
 ## Overview
 
-The **Multi-Cancer Detection System** is an AI-based medical image analysis platform developed as a graduation project. It uses the **Ultralytics YOLOv8** object detection framework to automatically detect and classify multiple cancer types from medical images.
+The **Multi-Cancer Detection System** is an AI-based medical image analysis platform developed as a graduation project. It uses the **Ultralytics YOLOv11n** object detection framework to automatically detect and classify multiple cancer types from medical images.
 
 Instead of relying on a single generalized model, the system employs **multiple specialized YOLOv8 models**, each trained exclusively for one cancer type. During inference, all models analyze the uploaded medical image in parallel, and the prediction with the **highest confidence score** is selected as the final diagnosis candidate.
 
