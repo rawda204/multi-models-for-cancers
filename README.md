@@ -1,6 +1,6 @@
 <div align="center">
 
-#  Multi-Cancer Detection System using YOLOv8
+#  Multi-Cancer Detection System using YOLOv11n
 
 **AI-Powered Computer-Aided Diagnosis Platform for Multi-Cancer Screening**
 
