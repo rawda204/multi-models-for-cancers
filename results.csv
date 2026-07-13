@@ -1,0 +1,200 @@
+image,cancer_type,confidence,risk_level
+000002-4-_png.rf.f95ff02bc5155616d7eb746000c34844.jpg,brain,0.757,High Risk
+000002-6-_png.rf.5b39724f892b6a82716bc4bd818322bd.jpg,lung,0.859,High Risk
+000003_png.rf.9dc6aeb9e4592a699d45fb1365bd7ca8.jpg,lung,0.856,High Risk
+000004-4-_png.rf.cf79142a777b56dfc4b5ce8d7991e6da.jpg,lung,0.836,High Risk
+000004-5-_png.rf.84b33b58e602d0bc1548fc3efc089575.jpg,breast,0.74,High Risk
+000004-7-_png.rf.60ceea4e84a7ad3d53a32052d6796994.jpg,breast,0.75,High Risk
+000006-4-_png.rf.0e652349f5adf9f3810129803b9c283c.jpg,lung,0.703,High Risk
+000006_png.rf.3a50680b0ee666a2bfb6862152aa5691.jpg,breast,0.867,High Risk
+000007-4-_png.rf.84573b3f22c8913443c07c29312d539f.jpg,brain,0.763,High Risk
+000007_png.rf.b4ee001c8a32f708628cd3c08829d989.jpg,lung,0.827,High Risk
+000008-3-_png.rf.8e01bb74b14ec434a5c3a7a5b76c0a85.jpg,brain,0.852,High Risk
+000009-2-_png.rf.bd7fec3b1f69e048680f5dd3e6118800.jpg,lung,0.792,High Risk
+000010-6-_png.rf.b03a486075649ed50d099be87d03deb8.jpg,lung,0.933,High Risk
+000013-6-_png.rf.15656b977ee6d783540fe27be641b00f.jpg,lung,0.76,High Risk
+000015-5-_png.rf.2ed3c870a8e3e4ffa844a45981d02b96.jpg,breast,0.806,High Risk
+000015-7-_png.rf.072f3d0293b54454e0bb0b161281c774.jpg,lung,0.906,High Risk
+000016-3-_png.rf.255a8ced5061881d4ca2bf47231cbd92.jpg,lung,0.871,High Risk
+000017-4-_png.rf.9ae686154b57f4cc1125ec2b99459551.jpg,breast,0.835,High Risk
+000018-6-_png.rf.ddae85141ae3f9fed19610a23d5cdcd7.jpg,lung,0.891,High Risk
+000024-5-_png.rf.3eb099d066c3793f07a63f33c45ae79f.jpg,lung,0.742,High Risk
+000024-7-_png.rf.55f26e02a3bbb53a56b5a75367021401.jpg,brain,0.796,High Risk
+000027-2-_png.rf.011659974b99e67212158d5ca707ad40.jpg,breast,0.872,High Risk
+000028-4-_png.rf.15880f56830bfd7d1c463b67c2809ed4.jpg,breast,0.704,High Risk
+000028-5-_png.rf.3d97a132d00f55a6e0874494bdf2cb47.jpg,breast,0.815,High Risk
+000028-7-_png.rf.77c545855d6ab5b7cf7ac82a51264aaf.jpg,breast,0.82,High Risk
+000029-4-_png.rf.810357bd20e308ef7ba472a5243ca7ad.jpg,brain,0.803,High Risk
+000030-2-_png.rf.9db042e08b7a394d06fa554e39acd8ba.jpg,breast,0.825,High Risk
+000030-5-_png.rf.2a5f3bc92acd8cf295b52ce6e3e3e18b.jpg,lung,0.695,Medium Risk
+000030-7-_png.rf.04824928c0f34c5700a39e820142e450.jpg,lung,0.731,High Risk
+000032_png.rf.4fa35318a2c002dd40142eecc63a7ba2.jpg,brain,0.872,High Risk
+000033_png.rf.45cc57c2c9085a5635b4a4bf6571d3e8.jpg,lung,0.929,High Risk
+000035-5-_png.rf.0a1ceb378f1d775f83c7567e93a27ef0.jpg,lung,0.835,High Risk
+000035_png.rf.853c1f376c08e914883ea37bb663b2c9.jpg,lung,0.931,High Risk
+000036-4-_png.rf.bf218f588dcc5b0a62d854f235d72da7.jpg,breast,0.675,Medium Risk
+000037-2-_png.rf.093a0243c9b01af7682413db4b9d3c23.jpg,lung,0.769,High Risk
+000038-2-_png.rf.24e295667cf0b61e8d82d0b6f33d3a6a.jpg,brain,0.639,Medium Risk
+000038-5-_png.rf.eaff1ffd990b90a60cdd062d724fcc84.jpg,lung,0.853,High Risk
+000038-7-_png.rf.e4a8fc49e37378e9fe1e72e081ab7229.jpg,lung,0.803,High Risk
+10-2-Copy_png.rf.0867efc7543630fc69126e3128e77d2f.jpg,lung,0.905,High Risk
+10-Copy-2-Copy_png.rf.c872bbb42537389b9d6025e2e6923343.jpg,lung,0.901,High Risk
+10-Copy-3-_png.rf.f56e1847b35b7c0fdfbd9a3b4b052e2e.jpg,lung,0.904,High Risk
+10-Copy-Copy_png.rf.f2a05f400cafeb8ad5139b2644a7ee51.jpg,lung,0.905,High Risk
+100_png.rf.5be97ab652a04786586fef039387fff2.jpg,brain,0.791,High Risk
+101_png.rf.5a4ee6df7669b4ec334e895c3f783fa5.jpg,brain,0.827,High Risk
+102_png.rf.d0d9b5953350d92eb6f7d98b4e3b2d59.jpg,lung,0.802,High Risk
+10_png.rf.be38056871cbe93a85df6e54ad0e6dac.jpg,brain,0.9,High Risk
+11-2-Copy_png.rf.f8d3b35d0c1a755c5ea856d64021fc32.jpg,lung,0.946,High Risk
+11-Copy-2-Copy_png.rf.ec4af3d92b0b8979f047d6b642e1f84c.jpg,lung,0.967,High Risk
+11-Copy-3-_png.rf.27e5634035be5edfff7e45e7c06edd06.jpg,lung,0.947,High Risk
+11-Copy-Copy_png.rf.53f74f840fa342578dd67ca0b1caf14e.jpg,lung,0.967,High Risk
+12-2-Copy_png.rf.41dd702390cfa2dc6a3674cb7649d446.jpg,brain,0.607,Medium Risk
+12-Copy-2-Copy_png.rf.cc12544eb845248c27eaf66318f2158a.jpg,lung,0.594,Medium Risk
+12-Copy-3-_png.rf.e435b6384bc9738117a1727110baf73e.jpg,brain,0.579,Medium Risk
+12-Copy-Copy_png.rf.fd354dff8ece6a67a6603b0c9d0d0fb2.jpg,lung,0.637,Medium Risk
+13-2-Copy_png.rf.92ae21ba0a5444754480c75e1c4c0130.jpg,breast,0.846,High Risk
+13-Copy-2-Copy_png.rf.f881c0010bd8a87d00628dbe5e0989be.jpg,lung,0.805,High Risk
+13-Copy-3-_png.rf.f6a3d888cd82fc21a8e26819e11a115d.jpg,lung,0.965,High Risk
+13-Copy-Copy_png.rf.440e6d642682aac28641acf68fe64be5.jpg,lung,0.965,High Risk
+16-2-_png.rf.9dbd64bdef36017476275bf4e133ed6e.jpg,lung,0.851,High Risk
+16-Copy-2-Copy_png.rf.f1614354ccf2fff64c90dc68811c53be.jpg,breast,0.786,High Risk
+16-Copy-3-_png.rf.e460cb0576b063944cbfcd7e59fd95f3.jpg,lung,0.821,High Risk
+16-Copy-Copy_png.rf.55870b1eb16b57f97371543d5f84f14d.jpg,lung,0.802,High Risk
+17-2-Copy_png.rf.f5789e51bb3fde2417f613e49ef5388a.jpg,breast,0.792,High Risk
+17-Copy-2-Copy_png.rf.9e80d3f64b1b39ae3275b9627a7de699.jpg,lung,0.864,High Risk
+17-Copy-3-_png.rf.4ea0b66438b51b107cd3de9d6fa47776.jpg,breast,0.79,High Risk
+17-Copy-Copy_png.rf.e1d9937240ea0a1971d9ffad395719b9.jpg,breast,0.784,High Risk
+18-2-Copy_png.rf.ba4d2a19070784c50c0f936546affd21.jpg,lung,0.968,High Risk
+18-Copy-2-Copy_png.rf.2706909a91021942225b74aba587edea.jpg,lung,0.963,High Risk
+18-Copy-3-_png.rf.6c438d126407e19ae4c0d2edfb89b39a.jpg,lung,0.969,High Risk
+18-Copy-Copy_png.rf.0e748f417a87ac10a3ce2bf4e2ba6253.jpg,lung,0.962,High Risk
+19-2-Copy_png.rf.4606076ead81f5208a8cd5fd53e8a837.jpg,lung,0.822,High Risk
+19-Copy-2-Copy_png.rf.156aded0ab94ae1a6c17019f23830911.jpg,lung,0.718,High Risk
+19-Copy-3-_png.rf.423c2d1b3edd521c14c1dfc79ac939fc.jpg,lung,0.826,High Risk
+19-Copy-Copy_png.rf.6e0546eff1eb0689b982c0cfa6d446ae.jpg,lung,0.787,High Risk
+1_png.rf.643b0cb218d1365f9626a7424bf40bb8.jpg,breast,0.788,High Risk
+2-2-Copy_png.rf.b52fe2a9646c7e8ef43b9fd1170af2ab.jpg,lung,0.93,High Risk
+2-Copy-2-Copy_png.rf.375772e1bf4aaac58773fe29e4605399.jpg,breast,0.685,Medium Risk
+2-Copy-3-_png.rf.41b9347fe1daae320f0e65f29dbc3a70.jpg,brain,0.73,High Risk
+20-2-Copy_png.rf.7e72dd2159f6b743fd2f6f31140b834e.jpg,lung,0.948,High Risk
+20-Copy-2-Copy_png.rf.0b2109baf9d1d2c1203d0312e30388ef.jpg,lung,0.947,High Risk
+20-Copy-Copy_png.rf.1cbb56911cbd1bb8faebbd74511fcef4.jpg,lung,0.946,High Risk
+202_png.rf.39983c051cea017a946dcdfb01693507.jpg,brain,0.915,High Risk
+203_png.rf.d535b2780dcd33298c0110839761d2d7.jpg,brain,0.876,High Risk
+204_png.rf.4a786b5d162becebfa7ef54c0213df1e.jpg,brain,0.912,High Risk
+205_png.rf.0fa33a6ff899e5f075b1207a16ba8569.jpg,brain,0.911,High Risk
+206_png.rf.b2ff1e2b52921711367ebf2da39c71ca.jpg,brain,0.911,High Risk
+207_png.rf.71f94e16450cdab0a3d345a32b52f43a.jpg,brain,0.931,High Risk
+208_png.rf.3e1ef7bb18bf4b9777f3eb36e54823f0.jpg,brain,0.913,High Risk
+209_png.rf.f3e09e895733e204addcd9c646eb67e3.jpg,brain,0.902,High Risk
+21-Copy-2-Copy_png.rf.4a8a24f1219bb9805798bccca3d68e02.jpg,brain,0.743,High Risk
+210_png.rf.509457e11d0c229921a38cb8da4b657c.jpg,brain,0.951,High Risk
+211_png.rf.c58c35cc1d60763aeedccc11b0f7797a.jpg,brain,0.89,High Risk
+212_png.rf.d716048f81ba812b533decb2cc17ffb8.jpg,brain,0.897,High Risk
+213_png.rf.1ac5e41f8c07828019b87613bb666608.jpg,brain,0.897,High Risk
+214_png.rf.a4b7e80c2b8cbea4c1b058530a350060.jpg,brain,0.902,High Risk
+21_png.rf.90b22ff9fe0164fc5d68b6bc726b4207.jpg,brain,0.758,High Risk
+21_png.rf.95a01fec77134f0a7497da317aeac057.jpg,brain,0.906,High Risk
+22_png.rf.d2917624cfa44605193c2b8355e5c00e.jpg,brain,0.91,High Risk
+22_png.rf.ddd03d3764037bbabc8f1fb00dc9321f.jpg,lung,0.976,High Risk
+23_png.rf.e0870b9269c188b8c390ac771dd21dc5.jpg,lung,0.745,High Risk
+3-2-Copy_png.rf.0b59530343377477ee4f3bc641c7ee49.jpg,lung,0.882,High Risk
+3-Copy-2-Copy_png.rf.45cc870de12230606abe6a48892c6aa3.jpg,lung,0.889,High Risk
+4-2-_png.rf.d8c428f992d1e54bf7e726d69d7bf617.jpg,lung,0.66,Medium Risk
+4-Copy-2-_png.rf.690cd80818c66ab6d31a73226fd5878a.jpg,brain,0.751,High Risk
+5_png.rf.eba23d30368ecefb69ec21d0886b655f.jpg,lung,0.945,High Risk
+6-Copy-2-Copy_png.rf.5250efd104c27cda0d3b3b4248123cf5.jpg,brain,0.85,High Risk
+6-Copy-3-_png.rf.42c66b504bbdfdeb6e80657b15d52e93.jpg,lung,0.885,High Risk
+7-Copy-2-_png.rf.6b6d749473c69416d8ceb609a1348436.jpg,lung,0.915,High Risk
+7-Copy-3-_png.rf.87dbade583c6ed480e3ec3a5798a6402.jpg,lung,0.792,High Risk
+8-2-Copy_png.rf.2ad80947cd60f9cc83f2a7ea2186bf0b.jpg,lung,0.943,High Risk
+8-Copy-2-Copy_png.rf.6b34f544bc260270ad0aa6698eb005dc.jpg,lung,0.966,High Risk
+8-Copy-3-_png.rf.4a1f1b426332dbed58db6a581ce288ce.jpg,lung,0.965,High Risk
+83_png.rf.4d2cd583cae90f87be10d90a36687245.jpg,brain,0.857,High Risk
+84_png.rf.0dcd25222f5c396952b528c438119e9e.jpg,brain,0.88,High Risk
+85_png.rf.da1db97bad270d42a1902fe46aecf68a.jpg,brain,0.91,High Risk
+86_png.rf.612010a891ce92580f2a2669825ca8f6.jpg,breast,0.85,High Risk
+87_png.rf.81c525c4f52188846fc29447cc78454b.jpg,brain,0.907,High Risk
+88_png.rf.16b57351d70b63a31c74c20930899bd1.jpg,brain,0.923,High Risk
+benign (1).jpg,breast,0.824,High Risk
+benign (10).jpg,breast,0.907,High Risk
+benign (16).jpg,breast,0.771,High Risk
+benign (2).jpg,breast,0.835,High Risk
+benign (24).jpg,breast,0.767,High Risk
+benign (27).jpg,breast,0.773,High Risk
+benign (28).jpg,lung,0.862,High Risk
+benign (29).jpg,lung,0.913,High Risk
+benign (30).jpg,breast,0.747,High Risk
+benign (31).jpg,lung,0.828,High Risk
+benign (33).jpg,breast,0.913,High Risk
+benign (35).jpg,lung,0.897,High Risk
+benign (39).jpg,breast,0.87,High Risk
+benign (4).jpg,breast,0.743,High Risk
+benign (49).jpg,breast,0.957,High Risk
+benign (54).jpg,breast,0.91,High Risk
+benign (55).jpg,lung,0.923,High Risk
+benign (57).jpg,lung,0.842,High Risk
+benign (59).jpg,breast,0.84,High Risk
+benign (6).jpg,breast,0.87,High Risk
+benign (60).jpg,lung,0.945,High Risk
+benign (65).jpg,breast,0.814,High Risk
+benign (69).jpg,lung,0.727,High Risk
+benign (7).jpg,breast,0.764,High Risk
+benign (71).jpg,lung,0.531,Medium Risk
+benign (72).jpg,lung,0.903,High Risk
+benign (75).jpg,lung,0.852,High Risk
+benign (80).jpg,breast,0.822,High Risk
+benign (82).jpg,breast,0.847,High Risk
+benign (84).jpg,breast,0.85,High Risk
+benign (9).jpg,breast,0.914,High Risk
+benign (91).jpg,lung,0.843,High Risk
+benign (93).jpg,lung,0.898,High Risk
+ISIC_0000012_jpg.rf.d32c686e10e5649348e7122fd3aae62f.jpg,skin,0.829,High Risk
+ISIC_0000013_jpg.rf.fdcb89db32c4bb425291be5a8993b7ca.jpg,skin,0.81,High Risk
+ISIC_0000014_jpg.rf.bba91c0b1e441ba351433a8b5e3e7b9f.jpg,breast,0.61,Medium Risk
+ISIC_0000017_downsampled_jpg.rf.3d76f8edaee8271b74c96e09d01974a2.jpg,skin,0.832,High Risk
+ISIC_0000029_downsampled_jpg.rf.7257060c12cd4bc26e45f0605e9ac3c0.jpg,skin,0.798,High Risk
+ISIC_0000035_downsampled_jpg.rf.cdcd433fa9188849e7c7b4d564f8e846.jpg,lung,0.846,High Risk
+ISIC_0000036_downsampled_jpg.rf.a7767f74d655cfc0b9be7e334f7b204d.jpg,lung,0.704,High Risk
+ISIC_0000044_downsampled_jpg.rf.eaced5100585fed6871bcab78a27bb00.jpg,breast,0.772,High Risk
+ISIC_0000046_downsampled_jpg.rf.46d279708e507ec95e4ef1e3297d6f82.jpg,breast,0.759,High Risk
+ISIC_0000051_downsampled_jpg.rf.c5a8e11659c9a54932e051f32279dcec.jpg,skin,0.509,Medium Risk
+ISIC_0000053_downsampled_jpg.rf.9550c9f252e8b121d743e0664f4c1649.jpg,skin,0.787,High Risk
+ISIC_0000055_downsampled_jpg.rf.231b499e9d9c5d56a075f1da8aa78299.jpg,breast,0.678,Medium Risk
+ISIC_0000058_downsampled_jpg.rf.75744ebdfa2c062f0ad419796ada25b4.jpg,skin,0.785,High Risk
+ISIC_0000061_downsampled_jpg.rf.6bb346b3c7b721dd3ed67878fac983b5.jpg,skin,0.774,High Risk
+ISIC_0000066_jpg.rf.ec2358c9397a03c7a93193b58222f78c.jpg,breast,0.692,Medium Risk
+ISIC_0000071_jpg.rf.7e9c6b61226d7607b15c3e8fd756f93d.jpg,skin,0.867,High Risk
+ISIC_0000073_jpg.rf.eb476caef41caf631df506a41e09fd15.jpg,breast,0.926,High Risk
+ISIC_0000077_downsampled_jpg.rf.75b947bf85b6e9f978507d365d4c5a12.jpg,breast,0.808,High Risk
+ISIC_0000079_downsampled_jpg.rf.678fe792b1c89342a66cbf974328f16c.jpg,lung,0.805,High Risk
+ISIC_0000095_downsampled_jpg.rf.8e5893b507f4d377c3b3a0863bc7254f.jpg,skin,0.818,High Risk
+ISIC_0000097_downsampled_jpg.rf.3501e3f8295bed4b8f8715cb3e812655.jpg,skin,0.744,High Risk
+ISIC_0000107_downsampled_jpg.rf.76e63db7aeb9eb25bc48a2b0b20c7cf5.jpg,breast,0.592,Medium Risk
+ISIC_0000111_downsampled_jpg.rf.590f58a67100e3448d8886f6d7571428.jpg,brain,0.798,High Risk
+ISIC_0000119_downsampled_jpg.rf.b6c224ddf2694def2c6f0d547b9b1e1f.jpg,skin,0.823,High Risk
+ISIC_0000127_downsampled_jpg.rf.cf4cee5f0a96c25aae2d12488c3e6878.jpg,lung,0.69,Medium Risk
+ISIC_0000133_downsampled_jpg.rf.df680d1a8ee0fcb683e85b1f48c117ed.jpg,skin,0.514,Medium Risk
+ISIC_0000134_downsampled_jpg.rf.62d492a9dc644cf211dd117eaa18f8dd.jpg,skin,0.845,High Risk
+ISIC_0000136_downsampled_jpg.rf.7d49070042a3778267559d698d7b137f.jpg,lung,0.722,High Risk
+ISIC_0000140_downsampled_jpg.rf.a0ccb2df3b3856e249bc9d9aa08c68e3.jpg,skin,0.836,High Risk
+ISIC_0000147_downsampled_jpg.rf.8cb39a95323de6c7161f8949e0b233c2.jpg,lung,0.938,High Risk
+ISIC_0000155_downsampled_jpg.rf.638cd5d3c0505df66abdb6dde055a0ff.jpg,breast,0.677,Medium Risk
+ISIC_0000163_jpg.rf.a7870dcd90cbf54e6b5e8b98f471e4c7.jpg,breast,0.656,Medium Risk
+ISIC_0000164_jpg.rf.17f6e5343c561baeb3e6887172ef99dc.jpg,breast,0.695,Medium Risk
+ISIC_0000169_jpg.rf.9278affe85ea0275ac760e8dcb34fb5d.jpg,lung,0.775,High Risk
+ISIC_0000175_jpg.rf.2ad38b39c56bfd027b979813eaa6fbfb.jpg,skin,0.774,High Risk
+ISIC_0000190_jpg.rf.8df7a649a0904a30adb800a3589a0b21.jpg,skin,0.83,High Risk
+ISIC_0000191_downsampled_jpg.rf.8f3a83e52f0a0ac6ce8fd4491a9dbe34.jpg,skin,0.543,Medium Risk
+ISIC_0000192_downsampled_jpg.rf.8e23dede061f654dae3f6ac30c32823c.jpg,lung,0.922,High Risk
+ISIC_0000195_downsampled_jpg.rf.93b21a52945850f7a33b9ed577d76c15.jpg,lung,0.766,High Risk
+ISIC_0000197_downsampled_jpg.rf.7e1907ea91deb6f5385d3dee4726db46.jpg,skin,0.855,High Risk
+ISIC_0000199_jpg.rf.5f6196570a7ad63a068a81c0e720a78d.jpg,skin,0.866,High Risk
+ISIC_0000200_jpg.rf.9408db336dd3022c78841b2d3d980197.jpg,skin,0.858,High Risk
+ISIC_0000201_downsampled_jpg.rf.a8d0425db74a897ef88e72f41c87b977.jpg,breast,0.924,High Risk
+ISIC_0000210_jpg.rf.5a7af78a601b5d4f98f5cd9af8d683c3.jpg,breast,0.925,High Risk
+ISIC_0000218_downsampled_jpg.rf.3f462aeb0f02e8c3162ebf048885ba03.jpg,skin,0.914,High Risk
+ISIC_0000230_jpg.rf.4b7ab999e1899d6fca5d890b2277c719.jpg,skin,0.835,High Risk
+ISIC_0000231_jpg.rf.a5c6f41b95563db43a4e439e4f3db2f0.jpg,skin,0.85,High Risk
+ISIC_0000234_jpg.rf.34f5ecab1366a4ed3389a658deb6d52f.jpg,skin,0.865,High Risk
